@@ -89,10 +89,10 @@ export default function Footer() {
               </span>
             </a>
             <a
-              href="mailto:contact@kevinhien.dev"
+              href="mailto:kevin.hien@epitech.eu"
               className="mt-3 block text-sm text-muted hover:text-white transition-colors"
             >
-              contact@kevinhien.dev
+              kevin.hien@epitech.eu
             </a>
           </div>
 

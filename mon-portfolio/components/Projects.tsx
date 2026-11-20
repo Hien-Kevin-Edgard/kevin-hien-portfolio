@@ -4,14 +4,14 @@ const projects = [
   {
     id: "01",
     tag: "SAAS · DASHBOARD",
-    title: "Pulse Analytics",
+    title: "Habitax",
     year: "2026",
     image: null,
     stats: [
       { value: "12M", label: "Événements / jour" },
       { value: "<80ms", label: "Temps de réponse" },
     ],
-    description: "Plateforme d'analytics temps réel pour équipes produit.",
+    description: "Plateforme de gestion immobilière.",
   },
   {
     id: "02",
